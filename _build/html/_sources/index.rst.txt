@@ -6,7 +6,7 @@ dbguard Documentation
 
 .. image:: https://img.shields.io/badge/version-1.0.0-blue
    :alt: Version
-.. image:: https://img.shields.io/badge/license-Apache--2.0-green
+.. image:: https://img.shields.io/badge/license-MIT-red
    :alt: License
 .. image:: https://img.shields.io/badge/go-1.22+-00ADD8
    :alt: Go
